@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+:root{
+    --light: #F9F6F0;
+    --primary: #8C1C13;
+    --primary-l: #C14949;
+    --secondary: #735751;
+    --secondary-l: #C6B0A9;
+
+    scroll-behavior: smooth;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Quicksand', Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: var(--light);
+    width: 100%;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header h1{
+    color: var(--primary);
+}
+
+main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10vh;
+}
+
+.content-input{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.content-input span{
+    color: var(--secondary);
+}
+
+.content-input input{
+    margin-top: 10px;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--secondary);
+    border-radius: 5px;
+    transition: all .6s;
+}
+
+.content-input input:focus{
+    outline: none;
+    box-shadow: 0px 0px 5px 0px var(--secondary),
+                0px 0px 10px 0px var(--secondary-l);
+}
+
+.content-list{
+    margin-top: 30px;
+    width: 30%;
+    height: 70vh;
+    overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+}
+
+.palavra-list{
+    width: 92%;
+    padding: 10px;
+    border: 2px solid var(--secondary);
+    background-color: var(--secondary-l);
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 0px #00000042;
+    margin-bottom: 20px;
+}
+
+.palavra{
+    font-size: 20px;
+    color: var(--primary);
+}
+
+.classe{
+    font-size: 14px;
+    color: var(--primary-l);
+}
+
+.descricao{
+    font-size: 14px;
+    text-align: justify;
+}
+
+@media screen and (max-width: 900px) {
+    .content-input input{
+        font-size: 16px;
+    }
+
+    .content-list{
+        margin-top: 30px;
+        width: 100%;
+        height: 60vh;
+        overflow-y: auto;
+    }
+
+    .palavra-list{
+        width: 80%;
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px 0px #00000042;
+        margin-bottom: 20px;
+    }
+}

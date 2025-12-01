@@ -1,0 +1,266 @@
+[
+    { 
+        "titulo": "Aramelo", 
+        "classe": "Cor", 
+        "corrsp": "Amarelo",
+        "desc": "A cor das petalas do girassol, da banana e do sol. A cor entre o veide e o ralanja no espectro visível." 
+    },
+    { 
+        "titulo": "Banco", 
+        "classe": "Cor", 
+        "corrsp": "Branco",
+        "desc": "A cor da neve, do leite e da pipoca. A cor que resulta da reflexdo total de todas as cores do espectro visível" 
+    },
+    { 
+        "titulo": "Azul", 
+        "classe": "Cor", 
+        "corrsp": "Azul",
+        "desc": "A cor do céu e dos mares. A cor entre o veide e o violeta." 
+    },
+    { 
+        "titulo": "Peto", 
+        "classe": "Cor", 
+        "corrsp": "Preto",
+        "desc": "A cor da escuridão, do carvão e do céu noturno. A cor que é a ausência de todas as outras cores do espectro visível." 
+    },
+    { 
+        "titulo": "Ralanja", 
+        "classe": "Cor", 
+        "corrsp": "Laranja",
+        "desc": "A cor da fruta laranja, da fruta tangerina e de meus cabelos. A cor entre o vermelho e o aramelo no espectro visível." 
+    },
+    { 
+        "titulo": "Veide", 
+        "classe": "Cor", 
+        "corrsp": "Verde",
+        "desc": "A cor das folhas, das gramas e de muitas roupas minhas. A cor entre o aramelo e o azul no espectro visível." 
+    },
+    { 
+        "titulo": "Ombinus", 
+        "classe": "Automoveis", 
+        "corrsp": "Onibus",
+        "desc": "O meio de condução que eu uso quando volto da UFPR, na maioria das vezes. <br> Eu vou voltar pra casa de ombinus." 
+    },
+    { 
+        "titulo": "Conde/Conder", 
+        "classe": "Verbo", 
+        "corrsp": "Esconde; Esconder",
+        "desc": "Deixar oculto; Não demonstrar; permanecer em segredo. <br> Conde o bico." 
+    },
+    { 
+        "titulo": "Diculpa/Diculpar", 
+        "classe": "Verbo", 
+        "corrsp": "Desculpa; Desculpar",
+        "desc": "Ato de perdoar. <br> Diculpa eu." 
+    },
+    { 
+        "titulo": "Tudar", 
+        "classe": "Verbo", 
+        "corrsp": "Estudar",
+        "desc": "Procurar adquirir o conhecimento de algo. <br> Eu vou tudar essa matéria agora." 
+    },
+    { 
+        "titulo": "Moçar/Moço", 
+        "classe": "Verbo", 
+        "corrsp": "Almoçar; Almoço",
+        "desc": "Fazer a refeição do 'moço', a refeição feita por volta do meio dia. <br> Hoje eu vou moçar no RU." 
+    },
+    { 
+        "titulo": "Mimir/Mimi", 
+        "classe": "Verbo", 
+        "corrsp": "Dormir; Dormi",
+        "desc": "Estar entregue ao sono, em um estado de respouso. <br> Acho que já vou mimir." 
+    },
+    { 
+        "titulo": "Queceu/Quecer", 
+        "classe": "Verbo", 
+        "corrsp": "Esqueceu; Esquecer",
+        "desc": "Não lembrar. Deixar passar. Um lapso de memória <br> Queci de mandar bodia." 
+    },
+    { 
+        "titulo": "Ispica/Ispicar", 
+        "classe": "Verbo", 
+        "corrsp": "Explica; Explicar",
+        "desc": "Fazer com que fique claro e compreensível; descomplicar uma ambiguidade: explicar um mistério. <br> Ispica isso pra mim?." 
+    },
+    { 
+        "titulo": "Quedito/Queditar", 
+        "classe": "Verbo", 
+        "corrsp": "Acredito; Acreditar",
+        "desc": "Crer, admitir como verdadeiro; aceitar como real; convencer-se da existência de alguma coisa. <br> Não quedito." 
+    },
+    { 
+        "titulo": "Queve", 
+        "classe": "Verbo", 
+        "corrsp": "Escrever",
+        "desc": "Representar pela escrita, com palavras, caracteres, sinais gráficos. <br> Cansei de queve." 
+    },
+    { 
+        "titulo": "Bodia", 
+        "classe": "Cumprimento", 
+        "corrsp": "Bom dia",
+        "desc": "Cumprimento destinado a alguém durante o período da manhã. <br> Bodia pessoal." 
+    },
+    { 
+        "titulo": "Owi", 
+        "classe": "Cumprimento", 
+        "corrsp": "Oi",
+        "desc": "Saudação usada para cumprimentar alguém. <br> Owi, tudo bem?." 
+    },
+    { 
+        "titulo": "Bavo", 
+        "classe": "Adjetivo", 
+        "corrsp": "Bravo",
+        "desc": "Que afronta o perigo. Que se irrita facilmente. Não legal" 
+    },
+    { 
+        "titulo": "Minhoca/Minhoco", 
+        "classe": "Adjetivo", 
+        "corrsp": "Dorminhoca",
+        "desc": "Adjetivo dado a quem dorme muito. <br> Seu minhoco!" 
+    },
+    { 
+        "titulo": "Quisito", 
+        "classe": "Adjetivo", 
+        "corrsp": "Esquisito",
+        "desc": "Aquilo que não é comum. <br> Essa comida está quisita." 
+    },
+    { 
+        "titulo": "Bsurdo", 
+        "classe": "Adjetivo", 
+        "corrsp": "Absurdo",
+        "desc": "Contrário à razão, ao senso comum. <br> Que bsurdo isso." 
+    },
+    { 
+        "titulo": "Tisti", 
+        "classe": "Adjetivo", 
+        "corrsp": "Triste",
+        "desc": "Que demonstra tristeza; que permanece em estado de tristeza; que não possui alegria. <br> Eu to tisti." 
+    },
+    { 
+        "titulo": "Confuça", 
+        "classe": "Adjetivo", 
+        "corrsp": "Confusa",
+        "desc": "Que contém ou expressa confusão; que se conseguiu confundir. Que está muito misturado; sem ordem; desordenado. <br> Fiquei confuça." 
+    },
+    { 
+        "titulo": "Engaçado", 
+        "classe": "Adjetivo", 
+        "corrsp": "Engraçado",
+        "desc": "Que tem muita graça, que faz rir; divertido, cômico. <br> Que engaçado isso." 
+    },
+    { 
+        "titulo": "Cabo", 
+        "classe": "Substantivo", 
+        "corrsp": "Acabou",
+        "desc": "Aquilo que chegou ao fim. <br> Cabo meus doces." 
+    },
+    { 
+        "titulo": "Homi", 
+        "classe": "Substantivo", 
+        "corrsp": "Homem",
+        "desc": "Mamífero da família dos primatas dotado de inteligência (as vezes nem tanto) e linguagem articulada." 
+    },
+    { 
+        "titulo": "Cucuuco", 
+        "classe": "Substantivo", 
+        "corrsp": "Cabeça",
+        "desc": "Extremidade superior do corpo de uma pessoa ou de outro animal que contém o cérebro, as orelhas, os olhos, a boca e o nariz. <br> Batemos o cucuuco." 
+    },
+    { 
+        "titulo": "Tuco-Tuco", 
+        "classe": "Substantivo", 
+        "corrsp": "Celular",
+        "desc": "Telefone celular, aparelho de intercomunicação autônoma de sistema central. <br> Só fica no tuco-tuco." 
+    },
+    { 
+        "titulo": "Chocoate", 
+        "classe": "Comida", 
+        "corrsp": "Chocolate",
+        "desc": "Doce feito a base de cacau. <br> Vou comprar um chocoate." 
+    },
+    { 
+        "titulo": "Nana", 
+        "classe": "Comida", 
+        "corrsp": "Banana",
+        "desc": "Fruta amarela que nasce de uma bananeira." 
+    },
+    { 
+        "titulo": "Imão", 
+        "classe": "Comida", 
+        "corrsp": "Limão",
+        "desc": "Fruta verde com sabor azedo. Usada em sucos e em temperos" 
+    },
+    { 
+        "titulo": "Moango", 
+        "classe": "Comida", 
+        "corrsp": "Morango",
+        "desc": "Fruta vermelha, conhecida por sua beleza e sabor. Muito usada em doces, bolos e sucos." 
+    },
+    { 
+        "titulo": "Futa", 
+        "classe": "Comida", 
+        "corrsp": "Fruta",
+        "desc": "Qualquer fruto, pseudofruto ou infrutescência comestível." 
+    },
+    { 
+        "titulo": "Mexa", 
+        "classe": "Comida", 
+        "corrsp": "Ameixa",
+        "desc": "Fruta redonda com casca roxa e um caroço interno. Muito comum em épocas natalinas." 
+    },
+    { 
+        "titulo": "Meancia", 
+        "classe": "Comida", 
+        "corrsp": "Melancia",
+        "desc": "Fruta redonda e grande, com casca em tons de verde e interior vermelho com sementes pretas. Refrescante. Usada muito para sucos. O shecretino ama." 
+    },
+    { 
+        "titulo": "Acabaxi", 
+        "classe": "Comida", 
+        "corrsp": "Abacaxi",
+        "desc": "Fruta conhecida por sua coroa e interior amarelo. Azeda ou doce, usada muito em sucos." 
+    },
+    { 
+        "titulo": "Cogubelo", 
+        "classe": "Comida", 
+        "corrsp": "Cogumelo",
+        "desc": "Fungo. Vegetal sem flores e sem clorofila, do qual existem várias espécies, e que prefere os lugares frios e úmidos." 
+    },
+    { 
+        "titulo": "Sipitoken", 
+        "classe": "Musica", 
+        "corrsp": "Sleep Token",
+        "desc": "Minha segunda banda favorita." 
+    },
+    { 
+        "titulo": "21 Pilotos", 
+        "classe": "Musica", 
+        "corrsp": "Twenty One Pilots",
+        "desc": "Minha banda favorita." 
+    },
+    { 
+        "titulo": "Agoga", 
+        "classe": "Advérbio", 
+        "corrsp": "Agora",
+        "desc": "Nesta hora. Neste exato momento. <br> Não quero fazer nada agoga" 
+    },
+    { 
+        "titulo": "Puque", 
+        "classe": "Advérbio", 
+        "corrsp": "Por que",
+        "desc": "Por qual razão, motivo. <br> Puque você faz esse?" 
+    },
+    { 
+        "titulo": "Um", 
+        "classe": "Advérbio", 
+        "corrsp": "Não",
+        "desc": "Modo de negar; negação, recusa. Indica oposição, contestação ou o contrário do que se afirma. <br> Um gosto desse." 
+    }
+]
+
+
+
+
+
+
